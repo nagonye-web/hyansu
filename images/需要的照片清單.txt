@@ -1,0 +1,12 @@
+把照片用下列檔名放進 images 資料夾，網站就會自動顯示（不用改程式）。
+
+hero.jpg  首頁主視覺（選用：沒放時顯示香水瓶插圖）
+story.jpg  品牌故事形象照
+products/afternoon-study.jpg  午後書房（香水），建議 1200×1500 直式（選用：沒放時顯示瓶身插圖）
+products/first-meeting.jpg  初次見面（香水），建議 1200×1500 直式（選用：沒放時顯示瓶身插圖）
+products/summer-night.jpg  夏夜海邊（香水），建議 1200×1500 直式（選用：沒放時顯示瓶身插圖）
+products/morning-bedroom.jpg  晨光臥室（室內擴香），建議 1200×1500 直式（選用：沒放時顯示瓶身插圖）
+products/after-bath.jpg  浴後（室內擴香），建議 1200×1500 直式（選用：沒放時顯示瓶身插圖）
+products/rainy-commute.jpg  雨後通勤（車用香氛），建議 1200×1500 直式（選用：沒放時顯示瓶身插圖）
+products/weekend-trip.jpg  週末出遊（車用香氛），建議 1200×1500 直式（選用：沒放時顯示瓶身插圖）
+products/old-house-nap.jpg  老宅午睡（線香），建議 1200×1500 直式（選用：沒放時顯示瓶身插圖）
